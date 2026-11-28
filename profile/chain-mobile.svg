@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 880" width="480" height="880" role="img" aria-label="工程链路：观测集群 → 流转代码 → 把关交付 → 驾驭智能">
+  <defs>
+    <linearGradient id="mbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080C14"/>
+      <stop offset="100%" stop-color="#0A1628"/>
+    </linearGradient>
+    <linearGradient id="mrail" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <pattern id="mgrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E3A5F" stroke-width="1" opacity="0.28"/>
+    </pattern>
+    <filter id="msoft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <!-- canvas -->
+  <rect x="0" y="0" width="480" height="880" rx="14" fill="url(#mbg)"/>
+  <rect x="0" y="0" width="480" height="880" rx="14" fill="url(#mgrid)"/>
+
+  <!-- vertical rail -->
+  <rect x="78.25" y="70" width="3.5" height="760" rx="1.75" fill="url(#mrail)" opacity="0.85"/>
+  <circle cx="80" cy="220" r="2.5" fill="#22D3EE" opacity="0.6"/>
+  <circle cx="80" cy="400" r="2.5" fill="#22D3EE" opacity="0.6"/>
+  <circle cx="80" cy="600" r="2.5" fill="#22D3EE" opacity="0.6"/>
+
+  <!-- traveling light -->
+  <g>
+    <circle r="11" fill="#22D3EE" opacity="0.18" filter="url(#msoft)"/>
+    <circle r="4.5" fill="#F8FAFC" opacity="0.95"/>
+    <animateMotion path="M80 70 V830" dur="12s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear"/>
+  </g>
+
+  <!-- ===== 01 · 观测集群 ===== -->
+  <polygon points="80,102 104.2,116 104.2,144 80,158 55.8,144 55.8,116" fill="#3B82F6" fill-opacity="0.14" stroke="#3B82F6" stroke-width="2"/>
+  <text x="80" y="133" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#93C5FD">01</text>
+  <text x="132" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="600" fill="#E2E8F0">观测集群</text>
+  <rect x="132" y="138" width="72" height="32" rx="16" fill="#101B2D" stroke="#1E3A5F"/>
+  <text x="168" y="154" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="500" fill="#94A3B8">k7s</text>
+
+  <!-- ===== 02 · 流转代码 ===== -->
+  <polygon points="80,282 104.2,296 104.2,324 80,338 55.8,324 55.8,296" fill="#F05032" fill-opacity="0.13" stroke="#F05032" stroke-width="2"/>
+  <text x="80" y="313" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#FCA5A5">02</text>
+  <text x="132" y="296" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="600" fill="#E2E8F0">流转代码</text>
+  <rect x="132" y="318" width="104" height="32" rx="16" fill="#101B2D" stroke="#1E3A5F"/>
+  <text x="184" y="334" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="500" fill="#94A3B8">GitFerry</text>
+  <rect x="132" y="358" width="168" height="32" rx="16" fill="#101B2D" stroke="#1E3A5F"/>
+  <text x="216" y="374" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="500" fill="#94A3B8">go-git-platform</text>
+
+  <!-- ===== 03 · 把关交付 ===== -->
+  <polygon points="80,462 104.2,476 104.2,504 80,518 55.8,504 55.8,476" fill="#A78BFA" fill-opacity="0.13" stroke="#A78BFA" stroke-width="2"/>
+  <text x="80" y="493" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#C4B5FD">03</text>
+  <text x="132" y="476" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="600" fill="#E2E8F0">把关交付</text>
+  <rect x="132" y="498" width="192" height="32" rx="16" fill="#101B2D" stroke="#1E3A5F"/>
+  <text x="228" y="514" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="500" fill="#94A3B8">code-review-service</text>
+  <rect x="132" y="538" width="80" height="32" rx="16" fill="#101B2D" stroke="#1E3A5F"/>
+  <text x="172" y="554" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="500" fill="#94A3B8">Argus</text>
+
+  <!-- ===== 04 · 驾驭智能 ===== -->
+  <polygon points="80,652 104.2,666 104.2,694 80,708 55.8,694 55.8,666" fill="#34D399" fill-opacity="0.13" stroke="#34D399" stroke-width="2"/>
+  <text x="80" y="683" text-anchor="middle" dominant-baseline="central" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#6EE7B7">04</text>
+  <text x="132" y="666" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="600" fill="#E2E8F0">驾驭智能</text>
+  <rect x="132" y="688" width="104" height="32" rx="16" fill="#101B2D" stroke="#1E3A5F"/>
+  <text x="184" y="704" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="500" fill="#94A3B8">goagent</text>
+  <rect x="132" y="728" width="144" height="32" rx="16" fill="#101B2D" stroke="#1E3A5F"/>
+  <text x="204" y="744" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="500" fill="#94A3B8">agent-memory</text>
+  <rect x="132" y="768" width="104" height="32" rx="16" fill="#101B2D" stroke="#1E3A5F"/>
+  <text x="184" y="784" text-anchor="middle" dominant-baseline="central" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="500" fill="#94A3B8">bianque</text>
+
+  <!-- caption -->
+  <text x="240" y="852" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="400" fill="#64748B">每个项目独立可用，也能串成一条链路</text>
+</svg>

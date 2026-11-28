@@ -1,42 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 150" width="1180" height="150" role="img" aria-label="语言分布：Go 49%，Vue 10%，Rust 10%，HTML 8%，Shell 6%，Python 4%，TypeScript 4%，Makefile 4%，JavaScript 2%，Ruby 2%，其他 2%">
-  <defs>
-    <linearGradient id="lbg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#080C14"/>
-      <stop offset="100%" stop-color="#0B1220"/>
-    </linearGradient>
-  </defs>
-
-  <rect x="0" y="0" width="1180" height="150" rx="14" fill="url(#lbg)"/>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 100" width="1180" height="100" role="img" aria-label="语言分布：Go 49%，Vue 10%，Rust 10%，HTML 8%，Shell 6%，Python 4%，TypeScript 4%，Makefile 4%，JavaScript 2%，Ruby 2%，其他 2%">
   <!-- stacked bar: 51 active own repos -->
   <g>
-    <rect x="40" y="36" width="539" height="16" rx="3" fill="#00ADD8"/>
-    <rect x="581" y="36" width="106" height="16" rx="3" fill="#41B883"/>
-    <rect x="689" y="36" width="106" height="16" rx="3" fill="#DEA584"/>
-    <rect x="797" y="36" width="84" height="16" rx="3" fill="#E34C26"/>
-    <rect x="883" y="36" width="63" height="16" rx="3" fill="#89E051"/>
-    <rect x="948" y="36" width="41" height="16" rx="3" fill="#3572A5"/>
-    <rect x="991" y="36" width="41" height="16" rx="3" fill="#3178C6"/>
-    <rect x="1034" y="36" width="41" height="16" rx="3" fill="#427819"/>
-    <rect x="1077" y="36" width="19" height="16" rx="3" fill="#F1E05A"/>
-    <rect x="1098" y="36" width="19" height="16" rx="3" fill="#A32D35"/>
-    <rect x="1119" y="36" width="21" height="16" rx="3" fill="#8B949E"/>
+    <rect x="40" y="16" width="539" height="16" rx="3" fill="#00ADD8"/>
+    <rect x="581" y="16" width="106" height="16" rx="3" fill="#41B883"/>
+    <rect x="689" y="16" width="106" height="16" rx="3" fill="#DEA584"/>
+    <rect x="797" y="16" width="84" height="16" rx="3" fill="#E34C26"/>
+    <rect x="883" y="16" width="63" height="16" rx="3" fill="#89E051"/>
+    <rect x="948" y="16" width="41" height="16" rx="3" fill="#3572A5"/>
+    <rect x="991" y="16" width="41" height="16" rx="3" fill="#3178C6"/>
+    <rect x="1034" y="16" width="41" height="16" rx="3" fill="#427819"/>
+    <rect x="1077" y="16" width="19" height="16" rx="3" fill="#F1E05A"/>
+    <rect x="1098" y="16" width="19" height="16" rx="3" fill="#A32D35"/>
+    <rect x="1119" y="16" width="21" height="16" rx="3" fill="#8B949E"/>
   </g>
 
   <!-- legend row 1 -->
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12">
-    <circle cx="46" cy="86" r="4" fill="#00ADD8"/><text x="58" y="90" fill="#94A3B8">Go 49%</text>
-    <circle cx="226" cy="86" r="4" fill="#41B883"/><text x="238" y="90" fill="#94A3B8">Vue 10%</text>
-    <circle cx="406" cy="86" r="4" fill="#DEA584"/><text x="418" y="90" fill="#94A3B8">Rust 10%</text>
-    <circle cx="586" cy="86" r="4" fill="#E34C26"/><text x="598" y="90" fill="#94A3B8">HTML 8%</text>
-    <circle cx="766" cy="86" r="4" fill="#89E051"/><text x="778" y="90" fill="#94A3B8">Shell 6%</text>
-    <circle cx="946" cy="86" r="4" fill="#3572A5"/><text x="958" y="90" fill="#94A3B8">Python 4%</text>
+    <circle cx="46" cy="60" r="4" fill="#00ADD8"/><text x="58" y="64" fill="#6B7280">Go 49%</text>
+    <circle cx="226" cy="60" r="4" fill="#41B883"/><text x="238" y="64" fill="#6B7280">Vue 10%</text>
+    <circle cx="406" cy="60" r="4" fill="#DEA584"/><text x="418" y="64" fill="#6B7280">Rust 10%</text>
+    <circle cx="586" cy="60" r="4" fill="#E34C26"/><text x="598" y="64" fill="#6B7280">HTML 8%</text>
+    <circle cx="766" cy="60" r="4" fill="#89E051"/><text x="778" y="64" fill="#6B7280">Shell 6%</text>
+    <circle cx="946" cy="60" r="4" fill="#3572A5"/><text x="958" y="64" fill="#6B7280">Python 4%</text>
 
     <!-- legend row 2 -->
-    <circle cx="46" cy="118" r="4" fill="#3178C6"/><text x="58" y="122" fill="#94A3B8">TypeScript 4%</text>
-    <circle cx="226" cy="118" r="4" fill="#427819"/><text x="238" y="122" fill="#94A3B8">Makefile 4%</text>
-    <circle cx="406" cy="118" r="4" fill="#F1E05A"/><text x="418" y="122" fill="#94A3B8">JavaScript 2%</text>
-    <circle cx="586" cy="118" r="4" fill="#A32D35"/><text x="598" y="122" fill="#94A3B8">Ruby 2%</text>
-    <circle cx="766" cy="118" r="4" fill="#8B949E"/><text x="778" y="122" fill="#94A3B8">其他 2%</text>
+    <circle cx="46" cy="88" r="4" fill="#3178C6"/><text x="58" y="92" fill="#6B7280">TypeScript 4%</text>
+    <circle cx="226" cy="88" r="4" fill="#427819"/><text x="238" y="92" fill="#6B7280">Makefile 4%</text>
+    <circle cx="406" cy="88" r="4" fill="#F1E05A"/><text x="418" y="92" fill="#6B7280">JavaScript 2%</text>
+    <circle cx="586" cy="88" r="4" fill="#A32D35"/><text x="598" y="92" fill="#6B7280">Ruby 2%</text>
+    <circle cx="766" cy="88" r="4" fill="#8B949E"/><text x="778" y="92" fill="#6B7280">其他 2%</text>
   </g>
 </svg>
