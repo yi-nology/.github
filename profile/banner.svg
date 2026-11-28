@@ -49,14 +49,27 @@
     <line x1="30" y1="14" x2="72" y2="34" stroke="#34D399" stroke-width="1.5" opacity="0.65"/>
     <line x1="-30" y1="18" x2="-58" y2="42" stroke="#F59E0B" stroke-width="1.5" opacity="0.55"/>
     <!-- light dots on links -->
-    <circle cx="48" cy="-28" r="2.5" fill="#93C5FD" opacity="0.9"/>
-    <circle cx="51" cy="24" r="2.5" fill="#6EE7B7" opacity="0.9"/>
-    <circle cx="-44" cy="30" r="2.2" fill="#FCD34D" opacity="0.8"/>
+    <circle cx="48" cy="-28" r="2.5" fill="#93C5FD" opacity="0.9">
+      <animate attributeName="cx" values="36;62;36" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="-21;-37;-21" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="51" cy="24" r="2.5" fill="#6EE7B7" opacity="0.9">
+      <animate attributeName="cx" values="37;66;37" dur="7s" begin="0.8s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="17;31;17" dur="7s" begin="0.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-44" cy="30" r="2.2" fill="#FCD34D" opacity="0.8">
+      <animate attributeName="cx" values="-33;-54;-33" dur="6.5s" begin="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="22;38;22" dur="6.5s" begin="1.6s" repeatCount="indefinite"/>
+    </circle>
     <!-- outer hex -->
     <polygon points="0,-42 36,-21 36,21 0,42 -36,21 -36,-21" fill="none" stroke="#22D3EE" stroke-width="2.5" opacity="0.9"/>
     <!-- inner hex -->
-    <polygon points="0,-21 18,-10.5 18,10.5 0,21 -18,10.5 -18,-10.5" fill="#22D3EE" opacity="0.16"/>
-    <circle cx="0" cy="0" r="5.5" fill="#22D3EE"/>
+    <polygon points="0,-21 18,-10.5 18,10.5 0,21 -18,10.5 -18,-10.5" fill="#22D3EE" opacity="0.16">
+      <animate attributeName="opacity" values="0.12;0.26;0.12" dur="7s" repeatCount="indefinite"/>
+    </polygon>
+    <circle cx="0" cy="0" r="5.5" fill="#22D3EE">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="7s" repeatCount="indefinite"/>
+    </circle>
     <!-- satellites -->
     <circle cx="72" cy="-44" r="8" fill="#3B82F6" opacity="0.9"/>
     <circle cx="78" cy="38" r="8" fill="#34D399" opacity="0.9"/>
@@ -76,9 +89,18 @@
     <line x1="1128" y1="120" x2="1058" y2="238" stroke="#22D3EE" stroke-width="1" opacity="0.4"/>
     <line x1="1058" y1="238" x2="985" y2="128" stroke="#22D3EE" stroke-width="1" opacity="0.4"/>
     <!-- edge light dots -->
-    <circle cx="1056" cy="124" r="2.5" fill="#67E8F9" opacity="0.85"/>
-    <circle cx="1093" cy="179" r="2.5" fill="#67E8F9" opacity="0.85"/>
-    <circle cx="1021" cy="183" r="2.5" fill="#67E8F9" opacity="0.85"/>
+    <circle cx="1056" cy="124" r="2.5" fill="#67E8F9" opacity="0.85">
+      <animate attributeName="cx" values="1056;1093;1056" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="124;179;124" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1093" cy="179" r="2.5" fill="#67E8F9" opacity="0.85">
+      <animate attributeName="cx" values="1093;1021;1093" dur="8s" begin="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="179;183;179" dur="8s" begin="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1021" cy="183" r="2.5" fill="#67E8F9" opacity="0.85">
+      <animate attributeName="cx" values="1021;985;1021" dur="8s" begin="5.2s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="183;128;183" dur="8s" begin="5.2s" repeatCount="indefinite"/>
+    </circle>
 
     <!-- node: k8s -->
     <g>
@@ -101,7 +123,13 @@
 
   <!-- bottom path -->
   <path d="M72 292 C 280 252, 430 312, 630 272 S 1000 276, 1210 296" fill="none" stroke="url(#accent)" stroke-width="2" opacity="0.5"/>
-  <circle cx="72" cy="292" r="4" fill="#3B82F6"/>
-  <circle cx="630" cy="272" r="4" fill="#22D3EE"/>
-  <circle cx="1210" cy="296" r="4" fill="#34D399"/>
+  <circle cx="72" cy="292" r="4" fill="#3B82F6">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="4.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="630" cy="272" r="4" fill="#22D3EE">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="4.5s" begin="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1210" cy="296" r="4" fill="#34D399">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="4.5s" begin="3s" repeatCount="indefinite"/>
+  </circle>
 </svg>

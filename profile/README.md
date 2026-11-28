@@ -7,7 +7,7 @@
   </p>
 
   <p>
-    <a href="https://github.com/orgs/yi-nology/repositories"><img src="https://img.shields.io/badge/51%20public%20repos-3B82F6?style=flat-square&logo=github&logoColor=white" alt="51 public repos"/></a>
+    <a href="https://github.com/orgs/yi-nology/repositories"><img src="https://img.shields.io/badge/63%20public%20repos-3B82F6?style=flat-square&logo=github&logoColor=white" alt="63 public repos"/></a>
     <a href="https://yi-nology.github.io"><img src="https://img.shields.io/badge/site-yi--nology.github.io-22D3EE?style=flat-square&logo=googlechrome&logoColor=black" alt="site"/></a>
     <a href="https://murphyyi.com"><img src="https://img.shields.io/badge/web-murphyyi.com-34D399?style=flat-square&logo=googlechrome&logoColor=black" alt="web"/></a>
     <img src="https://img.shields.io/badge/focus-K8s%20·%20Git%20·%20Agent-64748B?style=flat-square" alt="focus"/>
@@ -28,7 +28,7 @@
 Tauri 2 + Rust + React 构建的集群监控与运维工具：实时资源表格、服务拓扑、PromQL 即时查询、RBAC 越权审计，内置 AI 助手与 96 个 MCP 工具。桌面 / Web / iPad / Android 四形态。
 
 [![k7s](https://img.shields.io/badge/k7s-326CE5?style=flat-square&logo=kubernetes&logoColor=white)](https://github.com/yi-nology/k7s)
-[`k7s-core`](https://github.com/yi-nology/k7s-core) [`k7s-server`](https://github.com/yi-nology/k7s-server) [`k7s-frontend`](https://github.com/yi-nology/k7s-frontend) [`k7s-desktop`](https://github.com/yi-nology/k7s-desktop) [`k7s-ios`](https://github.com/yi-nology/k7s-ios) [`k7s-android`](https://github.com/yi-nology/k7s-android)
+[`k7s-core`](https://github.com/yi-nology/k7s-core) [`k7s-server`](https://github.com/yi-nology/k7s-server) [`k7s-frontend`](https://github.com/yi-nology/k7s-frontend) [`k7s-desktop`](https://github.com/yi-nology/k7s-desktop) [`k7s-ios`](https://github.com/yi-nology/k7s-ios) [`k7s-android`](https://github.com/yi-nology/k7s-android) [`k7s-commands`](https://github.com/yi-nology/k7s-commands) [`k7s-deps`](https://github.com/yi-nology/k7s-deps)
 
 `Rust` `TypeScript` `Tauri 2`
 
@@ -87,6 +87,47 @@ GitHub / GitLab / Gitea / Forgejo / Gitee / GitCode / 工蜂共用一套接口�
 </td>
 <td width="33%" valign="top">
 
+**Argus**
+<sub>AI 代码审查机器人</sub>
+
+多 agent 编排的代码审查——R1-R5 需求复核 / 影响面 / 专家插件 / 确定性裁决；审查工作台管任务、修复审批与合并资格门，工程交付中心覆盖 docker-compose / Helm / 裸 K8s。
+
+[![argus-service](https://img.shields.io/badge/argus--service-A78BFA?style=flat-square&logo=codeclimate&logoColor=white)](https://github.com/yi-nology/argus-service)
+[`argus`](https://github.com/yi-nology/argus) [`argus-frontend`](https://github.com/yi-nology/argus-frontend)
+
+`Go` `TypeScript` `Multi-agent`
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**JumpServer MCP**
+<sub>堡垒机管理面 + 执行面</sub>
+
+JumpServer 堡垒机的双面 MCP 服务：管理面管资产、账号、授权、命令过滤与审计检索（97 个工具），执行面经堡垒机跑命令、传文件（15 个工具）。共用 kit 底座——协议层、门禁、输出契约、留痕与凭据脱敏。
+
+[![jumpserver-mgmt](https://img.shields.io/badge/jumpserver--mgmt-22D3EE?style=flat-square&logo=jumpserver&logoColor=white)](https://github.com/yi-nology/jumpserver-mgmt)
+[`jumpserver-kit`](https://github.com/yi-nology/jumpserver-kit) [`jumpserver-exec`](https://github.com/yi-nology/jumpserver-exec)
+
+`Go` `MCP` `Ops`
+
+</td>
+<td width="33%" valign="top">
+
+**goagent**
+<sub>编排是代码，LLM 只做单环节</sub>
+
+多智能体编排通用内核 + 运行时装配层。kernel 提供确定性编排机制面（状态机 / 副作用闸 / 续跑 / 介入），runtime 装配成内存 / SQLite / PostgreSQL 集群三档模板，业务只写领域逻辑。
+
+[![goagent-kernel](https://img.shields.io/badge/goagent--kernel-34D399?style=flat-square&logo=robotframework&logoColor=white)](https://github.com/yi-nology/goagent-kernel)
+[`goagent-runtime`](https://github.com/yi-nology/goagent-runtime)
+
+`Go` `Agent` `Runtime`
+
+</td>
+<td width="33%" valign="top">
+
 **rainbow_bridge 虹桥**
 <sub>配置与资源管理平台</sub>
 
@@ -98,13 +139,29 @@ GitHub / GitLab / Gitea / Forgejo / Gitee / GitCode / 工蜂共用一套接口�
 
 </td>
 </tr>
+</table>
+
+<table>
 <tr>
-<td width="33%" valign="top">
+<td width="25%" valign="top">
+
+**shellkit**
+<sub>Bash 库 · 脚手架 · CLI</sub>
+
+写运维 shell 的起点：Bash 库 + 脚手架生成器 + CLI 框架，基线 Bash 3.2+。
+
+[![shellkit](https://img.shields.io/badge/shellkit-89E051?style=flat-square&logo=gnubash&logoColor=white)](https://github.com/yi-nology/shellkit)
+[`homebrew-shellkit`](https://github.com/yi-nology/homebrew-shellkit)
+
+`Bash` `CLI`
+
+</td>
+<td width="25%" valign="top">
 
 **zentao 禅道系**
-<sub>轻量项目管理与发布中心</sub>
+<sub>轻量项目管理</sub>
 
-Wails + Vue 桌面端项目管理，HTTP API 对接禅道数据；发布单管理、部署地址记录、发布快照与 Markdown / HTML 导出。
+Wails + Vue 桌面端项目管理，HTTP API 对接禅道数据，发布单与快照导出。
 
 [![zentao-mini](https://img.shields.io/badge/zentao--mini-3B82F6?style=flat-square)](https://github.com/yi-nology/zentao-mini)
 [![zentao-max](https://img.shields.io/badge/zentao--max-3B82F6?style=flat-square)](https://github.com/yi-nology/zentao-max)
@@ -112,29 +169,29 @@ Wails + Vue 桌面端项目管理，HTTP API 对接禅道数据；发布单管�
 `Go` `Wails` `Vue`
 
 </td>
-<td width="33%" valign="top">
+<td width="25%" valign="top">
 
 **SidecarOneStep「随航一步」**
 <sub>macOS Sidecar 一键增强</sub>
 
-一键连接 iPad 随航、远程控制、自动化集成与 MCP 接入。把 macOS 原生 Sidecar 从「能连」变成「好用」。
+一键连接 iPad 随航、远程控制、自动化集成与 MCP 接入。
 
 [![sidecarOneStep](https://img.shields.io/badge/sidecarOneStep-64748B?style=flat-square&logo=apple&logoColor=white)](https://github.com/yi-nology/sidecarOneStep)
 
 `macOS` `MCP`
 
 </td>
-<td width="33%" valign="top">
+<td width="25%" valign="top">
 
 **Agent 基础设施**
-<sub>编排是代码，记忆是代码</sub>
+<sub>记忆是代码，LLM 只做单次提炼</sub>
 
-LLM 只做单环节、只做单次提炼——编排层与记忆层都由代码兜底。agent-harness 管编排执行，agent-memory 管跨会话长期记忆，pulse 提供轻量服务骨架。
+agent-memory 跨会话长期记忆内核——捕获 / 提炼 / 晋升 / 召回 / 存储 / 迁移；pulse 轻量服务骨架。
 
-[![agent-harness](https://img.shields.io/badge/agent--harness-34D399?style=flat-square&logo=robotframework&logoColor=white)](https://github.com/yi-nology/agent-harness)
-[`agent-memory`](https://github.com/yi-nology/agent-memory) [`pulse`](https://github.com/yi-nology/pulse)
+[![agent-memory](https://img.shields.io/badge/agent--memory-34D399?style=flat-square&logo=robotframework&logoColor=white)](https://github.com/yi-nology/agent-memory)
+[`pulse`](https://github.com/yi-nology/pulse)
 
-`Go` `Agent` `Memory`
+`Go` `Memory`
 
 </td>
 </tr>
@@ -142,12 +199,21 @@ LLM 只做单环节、只做单次提炼——编排层与记忆层都由代码�
 
 ---
 
+## 工程链路
+
+<p align="center">
+  <img src="./chain.svg" alt="工程链路：观测集群 → 流转代码 → 把关交付 → 驾驭智能" width="100%"/>
+</p>
+
+---
+
 ## 更多仓库
 
 | 方向 | 仓库 | 说明 |
 |:--|:--|:--|
-| 脚手架 | [`cloudwego-template`](https://github.com/yi-nology/cloudwego-template) · [`scaffold`](https://github.com/yi-nology/scaffold) | CloudWeGo Hertz/Kitex 微服务模板、全套业务脚手架 |
+| 脚手架与模板 | [`cloudwego-template`](https://github.com/yi-nology/cloudwego-template) · [`scaffold`](https://github.com/yi-nology/scaffold) | CloudWeGo Hertz/Kitex 微服务模板、全套业务脚手架 |
 | 工程与工具 | [`git-manage-service`](https://github.com/yi-nology/git-manage-service) · [`iam-deploy`](https://github.com/yi-nology/iam-deploy) · [`promQLInsights`](https://github.com/yi-nology/promQLInsights) · [`sdk`](https://github.com/yi-nology/sdk) · [`shell`](https://github.com/yi-nology/shell) | Git 管理服务、IAM 部署、PromQL 分析、Go SDK、常用脚本 |
+| Go 公共库 | [`gopkg`](https://github.com/yi-nology/gopkg) · [`go-gongfeng`](https://github.com/yi-nology/go-gongfeng) · [`open-voice-bridge`](https://github.com/yi-nology/open-voice-bridge) | 公共包、工程化底座、语音通道 |
 | 站点与内容 | [`yi-nology.github.io`](https://github.com/yi-nology/yi-nology.github.io) · [`cv`](https://github.com/yi-nology/cv) · [`ework`](https://github.com/yi-nology/ework) · [`go-book`](https://github.com/yi-nology/go-book) | 组织官网、个人主页、导航站、Golang 入门书 |
 | 简历与演示 | [`resume`](https://github.com/yi-nology/resume) · [`resume-go`](https://github.com/yi-nology/resume-go) · [`mdresume`](https://github.com/yi-nology/mdresume) · [`film`](https://github.com/yi-nology/film) · [`WechatShare`](https://github.com/yi-nology/WechatShare) | 简历前后端、简历编写、演示项目 |
 | 归档 | [`agentkit`](https://github.com/yi-nology/agentkit) · [`common`](https://github.com/yi-nology/common) · [`zentao-release-center`](https://github.com/yi-nology/zentao-release-center) · [`home-system`](https://github.com/yi-nology/home-system) · [`home-system-f2e`](https://github.com/yi-nology/home-system-f2e) · [`sso-system`](https://github.com/yi-nology/sso-system) · [`wifi-qr`](https://github.com/yi-nology/wifi-qr) | agentkit 已迁移至 `oagentkit/*`；其余不再维护 |
@@ -157,10 +223,14 @@ LLM 只做单环节、只做单次提炼——编排层与记忆层都由代码�
 ## 技术栈
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,rust,react,ts,vue,python,java,kubernetes,docker,git&theme=dark&perline=10" alt="tech stack"/>
+  <img src="./langbar.svg" alt="语言分布" width="100%"/>
 </p>
 
-<p align="center"><sub>主力 Go / Rust / TypeScript · 云原生 Kubernetes / Docker · Agent / MCP</sub></p>
+<p align="center"><sub>按 51 个活跃自有仓的主语言计 · 共 63 个公开仓</sub></p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=go,rust,react,ts,vue,python,java,kubernetes,docker,git&theme=dark&perline=10" alt="tech stack"/>
+</p>
 
 ---
 
@@ -176,7 +246,7 @@ LLM 只做单环节、只做单次提炼——编排层与记忆层都由代码�
 
 <div align="center">
 
-[全部仓库](https://github.com/orgs/yi-nology/repositories) · [组织官网](https://yi-nology.github.io) · [murphyyi.com](https://murphyyi.com) · [k7s](https://github.com/yi-nology/k7s) · [GitFerry](https://github.com/yi-nology/git-ferry)
+[全部仓库](https://github.com/orgs/yi-nology/repositories) · [组织官网](https://yi-nology.github.io) · [murphyyi.com](https://murphyyi.com) · [k7s](https://github.com/yi-nology/k7s) · [GitFerry](https://github.com/yi-nology/git-ferry) · [Argus](https://github.com/yi-nology/argus-service)
 
 <sub>© yi-nology · 把复杂运维变简单</sub>
 
