@@ -11,7 +11,7 @@
   </p>
 
   <p>
-    <a href="https://github.com/orgs/yi-nology/repositories"><img src="https://img.shields.io/badge/63%20repos-3B82F6?style=flat-square&logo=github&logoColor=white" alt="63 public repos"/></a>
+    <a href="https://github.com/orgs/yi-nology/repositories"><img src="https://img.shields.io/badge/54%20repos-3B82F6?style=flat-square&logo=github&logoColor=white" alt="54 public repos"/></a>
     <a href="https://yi-nology.github.io"><img src="https://img.shields.io/badge/官网-22D3EE?style=flat-square&logo=googlechrome&logoColor=black" alt="site"/></a>
     <a href="https://murphyyi.com"><img src="https://img.shields.io/badge/murphyyi.com-34D399?style=flat-square&logo=googlechrome&logoColor=black" alt="web"/></a>
   </p>
@@ -31,11 +31,11 @@
 
 ## 产品矩阵
 
-### k7s · Lens 风格 Kubernetes 可视化监控
+### k7s · Lens 风格 Kubernetes 可视化监控 `兄弟组织 kube-mate`
 
-Tauri 2 + Rust + React 构建的集群监控与运维工具：实时资源表格、服务拓扑、PromQL 即时查询、RBAC 越权审计，内置 AI 助手与 96 个 MCP 工具。桌面 / Web / iPad / Android 四形态，另有 core / server / frontend 等 8 个卫星仓。
+Tauri 2 + Rust + React 构建的集群监控与运维工具：实时资源表格、服务拓扑、PromQL 即时查询、RBAC 越权审计，内置 AI 助手与 96 个 MCP 工具。桌面 / Web / iPad / Android 四形态。产品线已迁至兄弟组织 [kube-mate](https://github.com/kube-mate)，仍在活跃开发。
 
-[![k7s](https://img.shields.io/badge/k7s-326CE5?style=flat-square&logo=kubernetes&logoColor=white)](https://github.com/yi-nology/k7s) `Rust` `TypeScript` `Tauri 2`
+[![k7s](https://img.shields.io/badge/k7s-326CE5?style=flat-square&logo=kubernetes&logoColor=white)](https://github.com/kube-mate/k7s) `Rust` `TypeScript` `Tauri 2`
 
 ### GitFerry「摆渡」· 跨网 Git 同步微服务
 
@@ -61,11 +61,11 @@ GitHub / GitLab / Gitea / Forgejo / Gitee / GitCode / 工蜂共用一套接口�
 
 [![code-review-service](https://img.shields.io/badge/code--review--service-A78BFA?style=flat-square&logo=codeclimate&logoColor=white)](https://github.com/yi-nology/code-review-service) `Go` `Agent` `Code Review`
 
-### Argus · AI 代码审查机器人
+### Argus · PR 自动审查与受控变更
 
-多 agent 编排的代码审查——R1-R5 需求复核 / 影响面 / 专家插件 / 确定性裁决；审查工作台管任务、修复审批与合并资格门，工程交付中心覆盖 docker-compose / Helm / 裸 K8s。
+给它一个 PR，它读代码、对需求、派多个审查专家，把带证据的报告回帖到 PR 并给出 APPROVE / COMMENT / REQUEST_CHANGES 结论；高危修复走审批票，合并与推送走 preview→confirm 受控写。R1-R5 全管线 + 24 个 MCP 工具，生产 k3s 在役。
 
-[![argus-service](https://img.shields.io/badge/argus--service-A78BFA?style=flat-square&logo=codeclimate&logoColor=white)](https://github.com/yi-nology/argus-service) [`argus`](https://github.com/yi-nology/argus) [`argus-frontend`](https://github.com/yi-nology/argus-frontend) `Go` `TypeScript`
+[![argus-service](https://img.shields.io/badge/argus--service-A78BFA?style=flat-square&logo=codeclimate&logoColor=white)](https://github.com/yi-nology/argus-service) [`argus`](https://github.com/yi-nology/argus) [`argus-frontend`](https://github.com/yi-nology/argus-frontend) `Go` `TypeScript` `Multi-agent`
 
 ### zentao 禅道系 · 轻量项目管理与发布
 
@@ -73,17 +73,17 @@ Wails + Vue 桌面端项目管理，HTTP API 对接禅道数据；发布单管�
 
 [![zentao-mini](https://img.shields.io/badge/zentao--mini-3B82F6?style=flat-square)](https://github.com/yi-nology/zentao-mini) [`zentao-max`](https://github.com/yi-nology/zentao-max) `Go` `Wails`
 
-### goagent · 多智能体编排内核与运行时
+### Agent 基础设施 · 编排内核与记忆内核
 
-「编排是代码，LLM 只做单环节」——kernel 提供确定性编排机制面（状态机 / 副作用闸 / 续跑 / 介入），runtime 装配成内存 / SQLite / PostgreSQL 集群三档模板，业务只写领域逻辑。
+「编排是代码，LLM 只做单环节」——goagent-kernel 提供确定性编排机制面（报告协议 / 状态机 / 事件总线 / 副作用闸 / 续跑契约 / 介入面），runtime 装配成内存 / SQLite / PostgreSQL 集群三档模板；「记忆是代码，LLM 只做单次提炼」——agent-memory 长期记忆内核覆盖捕获 / 提炼 / 晋升 / 召回 / 存储 / 迁移。
 
-[![goagent-kernel](https://img.shields.io/badge/goagent--kernel-34D399?style=flat-square&logo=robotframework&logoColor=white)](https://github.com/yi-nology/goagent-kernel) [`goagent-runtime`](https://github.com/yi-nology/goagent-runtime) `Go` `Agent`
+[![goagent-kernel](https://img.shields.io/badge/goagent--kernel-34D399?style=flat-square&logo=robotframework&logoColor=white)](https://github.com/yi-nology/goagent-kernel) [`goagent-runtime`](https://github.com/yi-nology/goagent-runtime) [`agent-memory`](https://github.com/yi-nology/agent-memory) `Go` `Agent` `Memory`
 
-### Agent 基础设施 · 跨会话记忆与轻量服务
+### pulse · 本地优先项目管理 CLI
 
-「记忆是代码，LLM 只做单次提炼」——agent-memory 长期内核覆盖捕获 / 提炼 / 晋升 / 召回 / 存储 / 迁移；pulse 提供轻量服务骨架。
+任务 / 版本 / 成员 / 活动全部存在本机 SQLite，单人离线可用；v1.1 起覆盖研发交付闭环六实体（需求 / 评审 / 会议 / bug / 提测单 / 发版记录），多人协作走飞书多维表格双向同步，内置 MCP Server，可被编码代理直接驱动。
 
-[![agent-memory](https://img.shields.io/badge/agent--memory-34D399?style=flat-square&logo=robotframework&logoColor=white)](https://github.com/yi-nology/agent-memory) [`pulse`](https://github.com/yi-nology/pulse) `Go` `Memory`
+[![pulse](https://img.shields.io/badge/pulse-34D399?style=flat-square&logo=rocket&logoColor=white)](https://github.com/yi-nology/pulse) `Go` `CLI` `MCP`
 
 ### bianque 扁鹊 · 智能运维多智能体平台
 
@@ -142,7 +142,7 @@ Wails + Vue 桌面端项目管理，HTTP API 对接禅道数据；发布单管�
   <img src="./langbar.svg" alt="语言分布" width="100%"/>
 </p>
 
-<p align="center"><sub>按 51 个活跃自有仓的主语言计 · 共 63 个公开仓</sub></p>
+<p align="center"><sub>按 42 个活跃自有仓的主语言计 · 共 54 个公开仓（k7s 产品线在兄弟组织 kube-mate）</sub></p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=go,rust,react,ts,vue,python,java,kubernetes,docker,git&theme=dark&perline=10" alt="tech stack"/>
@@ -162,7 +162,7 @@ Wails + Vue 桌面端项目管理，HTTP API 对接禅道数据；发布单管�
 
 <div align="center">
 
-[全部仓库](https://github.com/orgs/yi-nology/repositories) · [组织官网](https://yi-nology.github.io) · [murphyyi.com](https://murphyyi.com) · [k7s](https://github.com/yi-nology/k7s) · [GitFerry](https://github.com/yi-nology/git-ferry) · [Argus](https://github.com/yi-nology/argus-service)
+[全部仓库](https://github.com/orgs/yi-nology/repositories) · [组织官网](https://yi-nology.github.io) · [murphyyi.com](https://murphyyi.com) · [k7s（kube-mate）](https://github.com/kube-mate/k7s) · [GitFerry](https://github.com/yi-nology/git-ferry) · [Argus](https://github.com/yi-nology/argus-service)
 
 <sub>© yi-nology · 把复杂运维变简单</sub>
 
